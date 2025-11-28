@@ -1,0 +1,27 @@
+.event-portal{
+  padding:20px;
+  background:var(--card);
+  border-radius:8px;
+  box-shadow:0 1px 3px rgba(0,0,0,0.06);
+  font-family: inherit;
+}
+
+.event-portal h2{
+  margin:0 0 8px 0;
+  color:var(--accent);
+}
+
+.event-portal .total{
+  color:var(--muted);
+  margin-bottom:12px;
+}
+
+.events-row{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.controls{
+  margin-top:12px;
+}
